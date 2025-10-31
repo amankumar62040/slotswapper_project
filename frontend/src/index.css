@@ -1,0 +1,196 @@
+/* ==============================
+   🌍 GLOBAL RESET & BASE
+   ============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", "Segoe UI", Roboto, sans-serif;
+}
+
+/* Smooth fade for page load */
+body {
+  background: linear-gradient(135deg, #ede7f6, #f3e5f5);
+  color: #2e003e;
+  overflow-x: hidden;
+  animation: fadeInBody 0.8s ease;
+}
+
+/* Container utility (centered layout) */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Default heading and text */
+h1, h2, h3, h4, h5 {
+  color: #4a148c;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+h1:hover, h2:hover {
+  color: #6a1b9a;
+}
+
+/* Paragraph styling */
+p {
+  color: #4a4a4a;
+  line-height: 1.6;
+  font-size: 1rem;
+  margin-top: 8px;
+}
+
+/* Links (global reset) */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ==============================
+   🧭 NAVBAR IMPORT AREA
+   ============================== */
+/* If you have Navbar.css, it will blend seamlessly with this design */
+
+
+/* ==============================
+   🧊 CARD / BOX UTILITY CLASSES
+   ============================== */
+
+.card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  margin: 20px 0;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(106, 27, 154, 0.2);
+}
+
+/* ==============================
+   🎨 BUTTON STYLES
+   ============================== */
+
+button {
+  background: linear-gradient(90deg, #7b1fa2, #ba68c8);
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #6a1b9a, #ab47bc);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 6px 12px rgba(123, 31, 162, 0.3);
+}
+
+/* ==============================
+   🧭 INPUT / FORM ELEMENTS
+   ============================== */
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px 14px;
+  margin: 10px 0;
+  border: 1px solid rgba(123, 31, 162, 0.2);
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #7b1fa2;
+  box-shadow: 0 0 6px rgba(123, 31, 162, 0.2);
+}
+
+/* ==============================
+   💫 PAGE ANIMATIONS
+   ============================== */
+
+@keyframes fadeInBody {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==============================
+   📱 RESPONSIVE DESIGN
+   ============================== */
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .container {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+
+/* ==============================
+   🌀 CUSTOM SCROLLBAR (nice detail)
+   ============================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3e5f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7b1fa2;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6a1b9a;
+}
+
+/* ==============================
+   🧭 FOOTER STYLING (optional)
+   ============================== */
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  font-size: 0.9rem;
+  color: #4a148c;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  animation: fadeInBody 0.8s ease;
+}

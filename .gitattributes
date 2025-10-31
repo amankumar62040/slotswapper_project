@@ -1,0 +1,24 @@
+# Dependencies
+# Auto detect text files and normalize line endings
+* text=auto
+
+node_modules/
+.env
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# lock files
+package-lock.json
+yarn.lock
